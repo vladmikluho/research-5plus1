@@ -1,0 +1,14 @@
+interface:
+  display_name: Независимая экспертиза 5+1
+  short_description: Пять независимых исследований и проверка выводов судьёй
+  default_prompt: Проведи независимую экспертизу 5+1 с помощью $research-5plus1, покажи
+    заключение судьи и все пять отчётов.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
